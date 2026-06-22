@@ -1,0 +1,15 @@
+# OSINT tools
+- OSINT automation tool using multiple modules: https://github.com/smicallef/spiderfoot
+- Harvesting mails, subdomains, names also using several modules: https://github.com/laramies/theharvester
+- Search query generator: https://inteltechniques.com/index.html
+- Scanner for registered accounts using Emails/Username: https://github.com/kaifcodec/user-scanner
+- Search engine for internet-connected devices: shodan.io
+- Reverse WHOIS lookup: https://www.reversewhois.io/ (Email/Username/Name to find domains linked to it)
+- Web Spider for paths and subdomains: https://github.com/jaeles-project/gospider
+- Recon tool for mapping domain: https://github.com/owasp-amass/amass
+- Certificate Logs (for subdomains also good): crt.sh
+- Screenshot Tool for domainlist (for fast viewing): https://github.com/sensepost/gowitness
+- Check for Domain Takeover: https://github.com/EdOverflow/can-i-take-over-xyz
+- Fetch files from given domain: https://github.com/m8sec/pymeta
+- Search for secrets in git, jira, slack, etc.: https://github.com/trufflesecurity/trufflehog
+- Collection of additional tools: https://bellingcat.gitbook.io/toolkit
